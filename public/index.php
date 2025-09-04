@@ -1,5 +1,5 @@
 <?php
-// public/index.php
+// public/index.php 2025-09-04
 ob_start();
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
